@@ -1,0 +1,166 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #eef1f4;
+  color: #333;
+  padding: 30px;
+  min-height: 100vh;
+}
+
+/* HEADER */
+header {
+  max-width: 850px;
+  margin: auto;
+  margin-bottom: 25px;
+  background: #d9e1e8;
+  padding: 20px 28px;
+  border-radius: 10px;
+  border: 1px solid #bcc7d1;
+}
+
+header h1 {
+  font-size: 30px;
+  font-weight: 600;
+  color: #2f3d4a;
+}
+
+/* MAIN */
+main {
+  max-width: 850px;
+  margin: auto;
+}
+
+/* FORM */
+form {
+  display: grid;
+  gap: 20px;
+}
+
+/* SECTION */
+section {
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 10px;
+  border: 1px solid #d5dde5;
+}
+
+section h2 {
+  font-size: 22px;
+  margin-bottom: 18px;
+  color: #445566;
+  border-bottom: 1px solid #e1e7ec;
+  padding-bottom: 8px;
+}
+
+/* LABEL */
+label {
+  display: block;
+  margin-bottom: 8px;
+  margin-top: 14px;
+  font-weight: 500;
+  color: #555;
+}
+
+/* INPUT - SELECT */
+input[type="text"],
+input[type="email"],
+select {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid #bcc7d1;
+  border-radius: 8px;
+  background: #f8fafc;
+  font-size: 15px;
+  outline: none;
+}
+
+input:focus,
+select:focus {
+  border-color: #7d97ad;
+}
+
+/* CHECKBOX */
+input[type="checkbox"] {
+  margin-right: 8px;
+}
+
+section label:has(input[type="checkbox"]) {
+  display: flex;
+  align-items: center;
+  margin-top: 12px;
+  padding: 8px 0;
+}
+
+/* BUTTONS */
+button {
+  padding: 11px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.25s;
+  margin-right: 10px;
+  margin-top: 12px;
+}
+
+/* Security buttons */
+section:nth-child(3) button {
+  background: #71869b;
+  color: white;
+}
+
+section:nth-child(3) button:hover {
+  background: #5f7387;
+}
+
+/* Save / Cancel */
+section:last-child {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+section:last-child button[type="submit"] {
+  background: #4d6b86;
+  color: white;
+}
+
+section:last-child button[type="submit"]:hover {
+  background: #3f5a72;
+}
+
+section:last-child button[type="button"] {
+  background: #d9e1e8;
+  color: #333;
+}
+
+section:last-child button[type="button"]:hover {
+  background: #c7d0d8;
+}
+
+/* RESPONSIVE */
+@media (max-width: 700px) {
+  body {
+    padding: 15px;
+  }
+
+  header,
+  section {
+    padding: 18px;
+  }
+
+  section:last-child {
+    flex-direction: column;
+  }
+
+  section:last-child button {
+    width: 100%;
+  }
+}

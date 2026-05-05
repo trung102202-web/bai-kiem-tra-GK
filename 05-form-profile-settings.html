@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exercise 05 - Profile Settings Form</title>
+    <link rel="stylesheet" href="style5.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Profile Settings</h1>
+    </header>
+
+    <main>
+      <form>
+        <section>
+          <h2>Account</h2>
+          <label for="fullName">Full Name</label>
+          <input id="fullName" type="text" />
+
+          <label for="email">Email</label>
+          <input id="email" type="email" />
+
+          <label for="language">Language</label>
+          <select id="language">
+            <option>English</option>
+            <option>Vietnamese</option>
+            <option>Japanese</option>
+          </select>
+        </section>
+
+        <section>
+          <h2>Preferences</h2>
+          <label>
+            <input type="checkbox" checked />
+            Email notifications
+          </label>
+          <label>
+            <input type="checkbox" />
+            Marketing updates
+          </label>
+
+          <label for="theme">Theme</label>
+          <select id="theme">
+            <option>Light</option>
+            <option>Dark</option>
+            <option>System</option>
+          </select>
+        </section>
+
+        <section>
+          <h2>Security</h2>
+          <button type="button">Change Password</button>
+          <button type="button">Enable 2FA</button>
+        </section>
+
+        <section>
+          <button type="submit">Save Changes</button>
+          <button type="button">Cancel</button>
+        </section>
+      </form>
+    </main>
+  </body>
+</html>

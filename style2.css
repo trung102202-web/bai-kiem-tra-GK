@@ -1,0 +1,170 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body nền rực rỡ */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2, #ff6ec4);
+  background-size: 300% 300%;
+  animation: bgMove 8s ease infinite;
+  padding: 30px;
+  min-height: 100vh;
+  color: #fff;
+}
+
+/* Hiệu ứng nền chuyển động */
+@keyframes bgMove {
+  0% {
+    background-position: left;
+  }
+  50% {
+    background-position: right;
+  }
+  100% {
+    background-position: left;
+  }
+}
+
+/* Header */
+header {
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(12px);
+  padding: 24px 30px;
+  border-radius: 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+header h1 {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+header button {
+  background: linear-gradient(45deg, #ff9a9e, #fad0c4);
+  color: #222;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+header button:hover {
+  transform: scale(1.08);
+}
+
+/* Layout */
+main {
+  display: grid;
+  gap: 22px;
+}
+
+/* Card section */
+section {
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(14px);
+  padding: 25px;
+  border-radius: 22px;
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+  transition: 0.3s;
+}
+
+section:hover {
+  transform: translateY(-6px);
+}
+
+section h2 {
+  font-size: 24px;
+  margin-bottom: 18px;
+  color: #fff;
+}
+
+/* Text */
+section p {
+  font-size: 17px;
+  color: #f8fafc;
+}
+
+/* Learning cards */
+article {
+  background: linear-gradient(135deg, #ffffff, #f3e7ff);
+  color: #222;
+  padding: 18px;
+  border-radius: 18px;
+  margin-bottom: 16px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+article:hover {
+  transform: scale(1.03);
+}
+
+article h3 {
+  color: #7c3aed;
+  margin-bottom: 8px;
+  font-size: 19px;
+}
+
+article p {
+  color: #555;
+  margin-bottom: 12px;
+}
+
+article button {
+  background: linear-gradient(45deg, #00dbde, #fc00ff);
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+article button:hover {
+  transform: scale(1.08);
+}
+
+/* Task list */
+ul {
+  list-style: none;
+}
+
+ul li {
+  background: rgba(255, 255, 255, 0.22);
+  padding: 14px;
+  margin-bottom: 12px;
+  border-radius: 14px;
+  color: #fff;
+  transition: 0.3s;
+}
+
+ul li:hover {
+  background: rgba(255, 255, 255, 0.35);
+  transform: translateX(6px);
+}
+
+/* Tablet layout */
+@media (min-width: 768px) {
+  main {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  section:first-child {
+    grid-column: span 2;
+  }
+
+  section:last-child {
+    grid-column: span 2;
+  }
+}
